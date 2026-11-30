@@ -15,6 +15,35 @@
     inputs.stylix.darwinModules.stylix
   ];
 
+  # Match `make nix-gc`, with a Nix-aware PATH and no interactive elevation.
+  # A system daemon can prune system and user profiles in one scheduled run.
+  launchd.daemons.nh-clean = {
+    path = [
+      config.nix.package
+      pkgs.coreutils
+    ];
+    script = ''
+      exec ${lib.getExe pkgs.nh} clean all \
+        --keep-since 4d --keep 3 --optimise --elevation-strategy none
+    '';
+    serviceConfig = {
+      StartCalendarInterval = [
+        {
+          Hour = 0;
+          Minute = 0;
+        }
+        {
+          Hour = 12;
+          Minute = 0;
+        }
+      ];
+      StandardOutPath = "/var/log/nh-clean.log";
+      StandardErrorPath = "/var/log/nh-clean.log";
+      LowPriorityIO = true;
+      Nice = 10;
+    };
+  };
+
   # nix-homebrew settings
   nix-homebrew = {
     # Install Homebrew under the default prefix

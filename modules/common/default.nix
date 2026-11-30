@@ -22,6 +22,10 @@
     "nix-command"
     "flakes"
   ];
+  nix.settings.auto-optimise-store = true;
+  # Collect unused store paths during builds before the disk fills up.
+  nix.settings.min-free = 10 * 1024 * 1024 * 1024;
+  nix.settings.max-free = 30 * 1024 * 1024 * 1024;
   nix.optimise.automatic = true;
   nix.gc.automatic = false;
 

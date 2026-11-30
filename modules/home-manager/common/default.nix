@@ -73,9 +73,8 @@
 
   programs.nh = {
     enable = true;
-    clean.enable = true;
-    # A list, not a string: on darwin the launchd agent passes a string as a
-    # single argv entry, which nh rejects (exit 2) so the clean never ran.
+    # Darwin uses modules/darwin/common's system daemon to clean all profiles.
+    clean.enable = !pkgs.stdenv.hostPlatform.isDarwin;
     clean.extraArgs = [
       "--keep-since"
       "4d"
