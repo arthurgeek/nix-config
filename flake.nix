@@ -141,7 +141,7 @@
     # claude-code plugins
     claude-plugins-official = {
       # renovate: datasource=git-refs depName=https://github.com/anthropics/claude-plugins-official
-      url = "github:anthropics/claude-plugins-official/0fbfda5a91f4adc311daca25acc99132f40f0b6e"; # main
+      url = "github:anthropics/claude-plugins-official/c976f697a0dd0ea98e9836908c6954f490674239"; # main
       flake = false;
     };
     superpowers = {
