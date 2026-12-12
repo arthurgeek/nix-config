@@ -722,17 +722,17 @@
     "openai-plugins": {
       "flake": false,
       "locked": {
-        "lastModified": 1795029264,
-        "narHash": "sha256-nbASEutLMZIqLGTucgSsdJ8XlyYYckDF2wIcTHK1jgw=",
+        "lastModified": 1796943323,
+        "narHash": "sha256-5ASpZpFohqWepU7mN1Zii3EBXDvxbUbbbibsxH47gDU=",
         "owner": "openai",
         "repo": "plugins",
-        "rev": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+        "rev": "31d70cc1dabdeb08f4e12e9b2209de4d262e7f96",
         "type": "github"
       },
       "original": {
         "owner": "openai",
         "repo": "plugins",
-        "rev": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+        "rev": "31d70cc1dabdeb08f4e12e9b2209de4d262e7f96",
         "type": "github"
       }
     },
