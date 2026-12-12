@@ -151,7 +151,7 @@
     };
     openai-plugins = {
       # renovate: datasource=git-refs depName=https://github.com/openai/plugins
-      url = "github:openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40"; # main
+      url = "github:openai/plugins/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96"; # main
       flake = false;
     };
     openai-skills = {
