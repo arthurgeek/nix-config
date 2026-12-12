@@ -36,7 +36,7 @@
     };
     homebrew-cask = {
       # renovate: datasource=git-refs depName=https://github.com/homebrew/homebrew-cask
-      url = "github:homebrew/homebrew-cask/db6b01beac91171fa41bab04e76b23fe4f25db8a"; # main
+      url = "github:homebrew/homebrew-cask/c6ef95fe81cec8e23b62e9d1913643fc52c7d933"; # main
       flake = false;
     };
     homebrew-barutsrb-tap = {
