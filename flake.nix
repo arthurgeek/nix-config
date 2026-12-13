@@ -59,7 +59,7 @@
     # Prebuilt nix-index database, for command-not-found hints and comma
     nix-index-database = {
       # renovate: datasource=git-refs depName=https://github.com/nix-community/nix-index-database
-      url = "github:nix-community/nix-index-database/c0407c1190fdae51c48d00ee363f04966700007d"; # main
+      url = "github:nix-community/nix-index-database/994c41041a6b4f1e58d01fe07f69a881553678e7"; # main
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
