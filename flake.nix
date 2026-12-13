@@ -88,7 +88,7 @@
     # following would buy a second full nixpkgs Qt6 closure for no benefit.
     caelestia-shell = {
       # renovate: datasource=github-releases depName=caelestia-dots/shell
-      url = "github:caelestia-dots/shell/d999d4878ee4cec134168e60d913714566a8cfa6"; # v2.5.0
+      url = "github:caelestia-dots/shell/e357dfb27efd6fdc1313cf6f39e6003df4429a3b"; # v2.6.0
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.caelestia-cli.follows = "caelestia-cli";
     };
