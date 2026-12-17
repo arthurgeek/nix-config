@@ -13,7 +13,7 @@
     # nix-darwin
     nix-darwin = {
       # renovate: datasource=git-refs depName=https://github.com/nix-darwin/nix-darwin
-      url = "github:nix-darwin/nix-darwin/594c680c429be020d7130cc2b17d43c4760d17c7"; # master
+      url = "github:nix-darwin/nix-darwin/6243c96409db44b509eb82bd0fefb04944c30bea"; # master
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
