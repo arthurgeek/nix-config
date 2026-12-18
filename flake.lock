@@ -179,17 +179,17 @@
     "cli-proxy-api": {
       "flake": false,
       "locked": {
-        "lastModified": 1795791007,
-        "narHash": "sha256-jkx9qG5M7i3lIfde+vnTmC89IHq4bE28pK5xJohdE2Q=",
+        "lastModified": 1797530259,
+        "narHash": "sha256-EHuL/g21TV6mA7b0eg1PaEAasC4A1mAW2P8hlmHYWGM=",
         "owner": "router-for-me",
         "repo": "CLIProxyAPI",
-        "rev": "dbe641f286a489ecb39e3c041c554371e6add864",
+        "rev": "4bcc50d0f164888104a1b64a79bb95dd3a459965",
         "type": "github"
       },
       "original": {
         "owner": "router-for-me",
         "repo": "CLIProxyAPI",
-        "rev": "dbe641f286a489ecb39e3c041c554371e6add864",
+        "rev": "4bcc50d0f164888104a1b64a79bb95dd3a459965",
         "type": "github"
       }
     },
