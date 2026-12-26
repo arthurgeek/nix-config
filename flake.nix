@@ -20,7 +20,7 @@
     # home-manager
     home-manager = {
       # renovate: datasource=git-refs depName=https://github.com/nix-community/home-manager
-      url = "github:nix-community/home-manager/5f5abf5eb8de62d954232f3797b5bf4505656b91"; # master
+      url = "github:nix-community/home-manager/b6cc56a63aff4bbf35f9b147820d3ff55a4acdce"; # master
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
