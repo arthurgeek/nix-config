@@ -47,7 +47,7 @@
 
     # NixOS profiles to optimize settings for different hardware
     # renovate: datasource=git-refs depName=https://github.com/nixos/nixos-hardware
-    hardware.url = "github:nixos/nixos-hardware/ea392e95934155edf72f1caece1d6ba4d05cbcbb"; # master
+    hardware.url = "github:nixos/nixos-hardware/c9ac4ad6463f8ad06d145ba850c41260a1048df6"; # master
 
     # Secure Boot for NixOS: signs the boot chain with keys enrolled in firmware
     lanzaboote = {
