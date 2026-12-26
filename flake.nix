@@ -66,7 +66,7 @@
     # stylix: one base16/base24 palette themes every supported program
     stylix = {
       # renovate: datasource=git-refs depName=https://github.com/nix-community/stylix
-      url = "github:nix-community/stylix/3482216365d1a373c31b5d500a8671ff78f66a10"; # master
+      url = "github:nix-community/stylix/f65f62832a895a0c7afa81181a163d285aaf3e0f"; # master
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
