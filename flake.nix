@@ -8,7 +8,7 @@
   inputs = {
     # nixpkgs
     # renovate: datasource=git-refs depName=https://github.com/NixOS/nixpkgs
-    nixpkgs.url = "github:NixOS/nixpkgs/d9479961b0aad699cf4ab2f6b5b4d8751dabeaea"; # nixpkgs-unstable
+    nixpkgs.url = "github:NixOS/nixpkgs/2996381a2e5e795cb45c4fa0d24255d4684a71f1"; # nixpkgs-unstable
 
     # nix-darwin
     nix-darwin = {
