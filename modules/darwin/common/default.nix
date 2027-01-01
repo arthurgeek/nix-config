@@ -15,7 +15,7 @@
     inputs.stylix.darwinModules.stylix
   ];
 
-  # Match `make nix-gc`, with a Nix-aware PATH and no interactive elevation.
+  # Leave store optimisation to Nix's separate schedule.
   # A system daemon can prune system and user profiles in one scheduled run.
   launchd.daemons.nh-clean = {
     path = [
@@ -24,7 +24,7 @@
     ];
     script = ''
       exec ${lib.getExe pkgs.nh} clean all \
-        --keep-since 4d --keep 3 --optimise --elevation-strategy none
+        --keep-since 4d --keep 3 --elevation-strategy none
     '';
     serviceConfig = {
       StartCalendarInterval = [
