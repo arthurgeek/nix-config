@@ -18,8 +18,6 @@
     "chatgpt"
     "lens"
     "nordvpn"
-    "openmtp"
     "steam"
-    "whatsapp"
   ];
 }
