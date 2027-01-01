@@ -15,11 +15,15 @@
             command = "difft --color=always --context={{diffContext}}";
           }
         ];
-        branchLogCmd = "git log --color=always {{branchName}} --";
+        branchLogs = [
+          { customLogCommand = "git log --color=always {{branchName}} --"; }
+          { }
+        ];
         commit.signOff = true;
         parseEmoji = true;
-        allBranchesLogCmds = [
-          "git log --all --color=always"
+        allBranchesLogs = [
+          { customLogCommand = "git log --all --color=always"; }
+          { }
         ];
       };
 
