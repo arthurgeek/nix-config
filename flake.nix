@@ -112,11 +112,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # Opinionated Jujutsu configuration for stacked workflows
-    # renovate: datasource=git-refs depName=https://github.com/LazyJJ-dev/LazyJJ
-    lazyjj-config.url = "github:LazyJJ-dev/LazyJJ/0acb115dbb66821995ba04bc1b3854aa52d00dde"; # main
-    lazyjj-config.flake = false;
-
     # Helix AI completion language server
     # renovate: datasource=github-releases depName=leona/helix-assist
     helix-assist.url = "github:leona/helix-assist/a4796433ae6d3c3b5da9484967fb209a9caea159"; # v1.0.12

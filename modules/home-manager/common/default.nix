@@ -10,7 +10,6 @@
   imports = [
     ../programs/atuin
     ../programs/git
-    ../programs/jujutsu
     ../programs/bat
     ../programs/btop
     ../programs/fish

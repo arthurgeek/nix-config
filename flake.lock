@@ -496,23 +496,6 @@
         "type": "github"
       }
     },
-    "lazyjj-config": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1769474464,
-        "narHash": "sha256-R1XXX3bAOba0tzsJblSbZjekL52izPAH8RAWLFf3EVI=",
-        "owner": "LazyJJ-dev",
-        "repo": "LazyJJ",
-        "rev": "0acb115dbb66821995ba04bc1b3854aa52d00dde",
-        "type": "github"
-      },
-      "original": {
-        "owner": "LazyJJ-dev",
-        "repo": "LazyJJ",
-        "rev": "0acb115dbb66821995ba04bc1b3854aa52d00dde",
-        "type": "github"
-      }
-    },
     "m3colours": {
       "flake": false,
       "locked": {
@@ -905,7 +888,6 @@
         "homebrew-cask": "homebrew-cask",
         "homebrew-core": "homebrew-core",
         "lanzaboote": "lanzaboote",
-        "lazyjj-config": "lazyjj-config",
         "nix-darwin": "nix-darwin",
         "nix-homebrew": "nix-homebrew",
         "nix-index-database": "nix-index-database",
