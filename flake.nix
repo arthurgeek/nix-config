@@ -78,7 +78,7 @@
     # noctalia shell
     noctalia = {
       # renovate: datasource=github-releases depName=noctalia-dev/noctalia-shell
-      url = "github:noctalia-dev/noctalia-shell/a5444b9a2c2bc7c1aed5c59298a268e45de14055"; # v5.6.0
+      url = "github:noctalia-dev/noctalia-shell/102ad37c506cfa11607b041bb1f32e9c1cac1b36"; # v5.8.0
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
