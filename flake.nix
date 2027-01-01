@@ -31,7 +31,7 @@
     };
     homebrew-core = {
       # renovate: datasource=git-refs depName=https://github.com/homebrew/homebrew-core
-      url = "github:homebrew/homebrew-core/92aedddfc4e5f2bb2e77aec088e09a006a087bd3"; # main
+      url = "github:homebrew/homebrew-core/59d96ff289b25f81180de7995221ff862aa0a3b2"; # main
       flake = false;
     };
     homebrew-cask = {
