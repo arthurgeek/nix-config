@@ -52,8 +52,6 @@
   boot = {
     kernelPackages = pkgs.linuxPackages_latest;
     consoleLogLevel = 0;
-    initrd.systemd.enable = true;
-    initrd.verbose = false;
     kernelParams = [
       "quiet"
       "splash"
@@ -121,7 +119,6 @@
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
-    jack.enable = true;
   };
 
   # User account
@@ -161,6 +158,7 @@
     killall
     nvme-cli # nvme: SSD model, firmware, health and SMART logs
     pciutils # lspci: what is actually on the PCI bus
+    config.services.pipewire.package.jack # pw-jack scopes JACK libraries to the launched app
   ];
 
   # Keyboard
