@@ -30,7 +30,6 @@
       k = "kubectl";
       vim = "hx";
       vi = "hx";
-      nvim = "hx";
     };
 
     plugins = [
