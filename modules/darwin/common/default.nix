@@ -56,7 +56,6 @@
     taps = {
       "homebrew/homebrew-core" = inputs.homebrew-core;
       "homebrew/homebrew-cask" = inputs.homebrew-cask;
-      "BarutSRB/homebrew-tap" = inputs.homebrew-barutsrb-tap;
     };
 
     # With mutableTaps disabled, taps can no longer be added imperatively with `brew tap`.

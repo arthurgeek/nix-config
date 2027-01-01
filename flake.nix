@@ -39,11 +39,6 @@
       url = "github:homebrew/homebrew-cask/4eebadf55d89da3316b7e4aa4db168fd18c27692"; # main
       flake = false;
     };
-    homebrew-barutsrb-tap = {
-      # renovate: datasource=git-refs depName=https://github.com/BarutSRB/homebrew-tap
-      url = "github:BarutSRB/homebrew-tap/ed66148f36a9b5458d705ed15b5f36a682ed72da"; # main
-      flake = false;
-    };
 
     # NixOS profiles to optimize settings for different hardware
     # renovate: datasource=git-refs depName=https://github.com/nixos/nixos-hardware

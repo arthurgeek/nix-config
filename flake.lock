@@ -421,23 +421,6 @@
         "type": "github"
       }
     },
-    "homebrew-barutsrb-tap": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1788753221,
-        "narHash": "sha256-+HrnxHGLg3vGh2HzWZ+891f5QBRon5cvM7Rr9lV2kvw=",
-        "owner": "BarutSRB",
-        "repo": "homebrew-tap",
-        "rev": "ed66148f36a9b5458d705ed15b5f36a682ed72da",
-        "type": "github"
-      },
-      "original": {
-        "owner": "BarutSRB",
-        "repo": "homebrew-tap",
-        "rev": "ed66148f36a9b5458d705ed15b5f36a682ed72da",
-        "type": "github"
-      }
-    },
     "homebrew-cask": {
       "flake": false,
       "locked": {
@@ -884,7 +867,6 @@
         "hardware": "hardware",
         "helix-assist": "helix-assist",
         "home-manager": "home-manager",
-        "homebrew-barutsrb-tap": "homebrew-barutsrb-tap",
         "homebrew-cask": "homebrew-cask",
         "homebrew-core": "homebrew-core",
         "lanzaboote": "lanzaboote",

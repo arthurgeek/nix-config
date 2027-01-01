@@ -28,7 +28,6 @@
     ../programs/eza
     ../programs/fastfetch
     ../programs/ripgrep
-    ../programs/omniwm
     ../programs/codex
     ../programs/gh
     ../programs/glow
