@@ -1,5 +1,6 @@
 {
   config,
+  inputs,
   lib,
   pkgs,
   ...
@@ -9,10 +10,35 @@
   # and niri sessions are selectable. regreet drives greetd's default session
   # (via sway), lists every wayland session it finds in XDG data dirs, and
   # remembers the last user and session on its own.
-  # Theme, font and cursor come from stylix (modules/common/theme.nix); the
-  # font is rendered on a scale-2 output (see below), so its 11pt is
-  # effectively 22px on the 4K panel.
-  services.displayManager.regreet.enable = true;
+  #
+  # Stylix's ReGreet target expects the default cage command. Apply the same
+  # palette and GTK settings directly so the greeter can run under sway.
+  stylix.targets.regreet.enable = false;
+  services.displayManager.regreet =
+    let
+      inherit (config.stylix) cursor fonts icons;
+      dark = config.stylix.polarity == "dark";
+    in
+    {
+      enable = true;
+      theme = {
+        package = pkgs.adw-gtk3;
+        name = "adw-gtk3";
+      };
+      font = { inherit (fonts.sansSerif) name package; };
+      cursorTheme = { inherit (cursor) name package; };
+      iconTheme = {
+        inherit (icons) package;
+        name = if dark then icons.dark else icons.light;
+      };
+      settings.GTK.application_prefer_dark_theme = dark;
+      settings.background.fit = "Cover";
+      extraCss =
+        (config.lib.stylix.colors {
+          template = builtins.readFile "${inputs.stylix}/modules/regreet/gtk.css.mustache";
+          extension = ".css";
+        }).outPath;
+    };
 
   # cage renders regreet unreadably small on a 4K panel and has no scale
   # option — it always hands the client a scale-1 output. GDK_SCALE does not
@@ -21,10 +47,6 @@
   # without it). Only the compositor can set the scale, so run the greeter
   # under sway, which can. This restates the regreet module's own (mkDefault)
   # command with sway in cage's place.
-  #
-  # stylix warns on any command other than the cage default ("custom ... value
-  # may not work"). Expected: it themes regreet through regreet's own settings
-  # and CSS, which don't depend on the compositor.
   services.greetd.settings.default_session.command =
     let
       greeterSway = pkgs.writeText "greetd-sway.conf" ''
