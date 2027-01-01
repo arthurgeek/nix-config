@@ -31,7 +31,6 @@
     ../programs/codex
     ../programs/gh
     ../programs/glow
-    ../programs/spotify-player
   ];
 
   # Nicely reload system units when changing configs
