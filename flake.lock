@@ -186,23 +186,6 @@
         "type": "github"
       }
     },
-    "claude-plugins-official": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1797625748,
-        "narHash": "sha256-URuxIAZKCaFV7MkCvO2aEQgp2JZGwfwFx2S6+on+L1Y=",
-        "owner": "anthropics",
-        "repo": "claude-plugins-official",
-        "rev": "c9308d8f85c0dd11919e9c9620743e5246980241",
-        "type": "github"
-      },
-      "original": {
-        "owner": "anthropics",
-        "repo": "claude-plugins-official",
-        "rev": "c9308d8f85c0dd11919e9c9620743e5246980241",
-        "type": "github"
-      }
-    },
     "cli-proxy-api": {
       "flake": false,
       "locked": {
@@ -592,26 +575,6 @@
         "type": "github"
       }
     },
-    "nix-claude-code": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1798573311,
-        "narHash": "sha256-g4ic3E41zvBksryJCDQE+/smemw2wjN8hJnfrVSVn68=",
-        "owner": "ryoppippi",
-        "repo": "nix-claude-code",
-        "rev": "0e51dc1cd02e9135cb2c0d3e654388830d79622e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "ryoppippi",
-        "repo": "nix-claude-code",
-        "type": "github"
-      }
-    },
     "nix-darwin": {
       "inputs": {
         "nixpkgs": [
@@ -933,7 +896,6 @@
       "inputs": {
         "caelestia-cli": "caelestia-cli",
         "caelestia-shell": "caelestia-shell_2",
-        "claude-plugins-official": "claude-plugins-official",
         "cli-proxy-api": "cli-proxy-api",
         "codex-cli-nix": "codex-cli-nix",
         "hardware": "hardware",
@@ -944,7 +906,6 @@
         "homebrew-core": "homebrew-core",
         "lanzaboote": "lanzaboote",
         "lazyjj-config": "lazyjj-config",
-        "nix-claude-code": "nix-claude-code",
         "nix-darwin": "nix-darwin",
         "nix-homebrew": "nix-homebrew",
         "nix-index-database": "nix-index-database",

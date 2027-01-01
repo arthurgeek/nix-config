@@ -23,9 +23,8 @@ let
     else
       "/home/${userConfig.name}";
 
-  # Keep this identical to the Claude module: Superpowers hardcodes
-  # `docs/superpowers/`, while this configuration keeps plans and specs directly
-  # under `docs/`. The derivation name must match the Codex plugin manifest.
+  # Keep plans and specs under `docs/` instead of Superpowers' default
+  # `docs/superpowers/`. The derivation name must match the Codex plugin manifest.
   superpowers = pkgs.runCommand "superpowers" { } ''
     cp -r ${inputs.superpowers} $out
     chmod -R +w $out
@@ -101,8 +100,7 @@ in
         vim_mode_default = true;
       };
 
-      # Closest Codex equivalent to Claude's automatic permission mode: the
-      # reviewer handles routine escalation prompts, while commands stay inside
+      # The reviewer handles routine escalation prompts, while commands stay inside
       # a workspace-write sandbox unless an escalation is explicitly approved.
       approval_policy = "on-request";
       approvals_reviewer = "guardian_subagent";
@@ -125,9 +123,7 @@ in
       };
     };
 
-    # Native Codex counterparts for the Claude development, frontend, review,
-    # security, and commit/PR workflows. Plugins bring their own skills and are
-    # installed into Home Manager's local Codex marketplace.
+    # Install plugins and their skills into Home Manager's local Codex marketplace.
     plugins = [
       superpowers
       "${inputs.openai-plugins}/plugins/build-web-apps"

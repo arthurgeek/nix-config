@@ -30,7 +30,6 @@
     ../programs/fastfetch
     ../programs/ripgrep
     ../programs/omniwm
-    ../programs/claude-code
     ../programs/codex
     ../programs/gh
     ../programs/glow

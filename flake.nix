@@ -105,19 +105,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # claude-code official binary distribution.
-    # Intentionally NOT pinned to a SHA (unlike every other input above): this
-    # follows `main` live, so `nix flake update nix-claude-code` re-locks it to
-    # the latest commit on the branch. No Renovate annotation — there is no SHA
-    # in the URL for it to bump.
-    nix-claude-code = {
-      url = "github:ryoppippi/nix-claude-code"; # main
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    # Codex CLI native binary distribution. Like nix-claude-code above, this
-    # follows main live; codex-cli-nix tracks official Codex releases hourly,
-    # while flake.lock keeps each configuration build reproducible.
+    # codex-cli-nix tracks official Codex releases hourly on main.
+    # flake.lock pins the revision for reproducible builds.
     codex-cli-nix = {
       url = "github:sadjow/codex-cli-nix"; # main
       inputs.nixpkgs.follows = "nixpkgs";
@@ -138,12 +127,6 @@
     cli-proxy-api.url = "github:router-for-me/CLIProxyAPI/96d7d7bb7bbfbd0501eb384e91cca9237ca26ac6"; # v8.2.0
     cli-proxy-api.flake = false;
 
-    # claude-code plugins
-    claude-plugins-official = {
-      # renovate: datasource=git-refs depName=https://github.com/anthropics/claude-plugins-official
-      url = "github:anthropics/claude-plugins-official/c9308d8f85c0dd11919e9c9620743e5246980241"; # main
-      flake = false;
-    };
     superpowers = {
       # renovate: datasource=github-releases depName=obra/superpowers
       url = "github:obra/superpowers/522986dabe61efd8bee711a6ffe30df679cf6195"; # v7.1.0
