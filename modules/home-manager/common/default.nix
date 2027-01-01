@@ -48,6 +48,7 @@
       with pkgs;
       [
         # CLI tools
+        coreutils # GNU du, df, sort, etc.
         dust # visual du
         fd # find, but fast
         tldr # abridged man pages
