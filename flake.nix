@@ -101,7 +101,7 @@
     # shell's `with-cli` wrapper on the same rev.
     caelestia-cli = {
       # renovate: datasource=github-releases depName=caelestia-dots/cli
-      url = "github:caelestia-dots/cli/82265df3665b40184e8bdc2165541e072c5a4971"; # v1.1.3
+      url = "github:caelestia-dots/cli/0a835419036758daa3600c50a52f38f2a4136e80"; # v1.1.4
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
