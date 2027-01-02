@@ -67,7 +67,7 @@
 
     # Colour schemes for stylix, in base16 and base24 (modules/common/theme.nix)
     # renovate: datasource=git-refs depName=https://github.com/tinted-theming/schemes
-    tinted-schemes.url = "github:tinted-theming/schemes/6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6"; # spec-0.11
+    tinted-schemes.url = "github:tinted-theming/schemes/712cbf377a077228b8f21c25a3a42495c705f7ee"; # spec-0.11
     tinted-schemes.flake = false;
 
     # noctalia shell
