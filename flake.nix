@@ -114,7 +114,7 @@
 
     # Local API bridge for Codex subscription OAuth
     # renovate: datasource=github-releases depName=router-for-me/CLIProxyAPI
-    cli-proxy-api.url = "github:router-for-me/CLIProxyAPI/96d7d7bb7bbfbd0501eb384e91cca9237ca26ac6"; # v8.2.0
+    cli-proxy-api.url = "github:router-for-me/CLIProxyAPI/42fa4673614f7f755089eb2e0f962d6a14085bb2"; # v8.2.1
     cli-proxy-api.flake = false;
 
     superpowers = {
